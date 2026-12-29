@@ -1,0 +1,5 @@
+Estrategia,Retorno Total (%),CAGR (%),Volatilidad (%),Sharpe,Max Drawdown (%)
+S&P 475 (Sin 25 peores),3962.95,13.14,15.17,0.67,-32.43
+S&P 450 (Sin 50 peores),3857.74,13.04,15.09,0.67,-32.05
+S&P 400 (Sin 100 peores),3819.76,13.01,15.5,0.65,-33.44
+S&P 500 Normal (SPY),1572.83,9.85,17.58,0.39,-37.55
